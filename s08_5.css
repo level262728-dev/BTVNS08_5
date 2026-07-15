@@ -1,0 +1,740 @@
+/* ==========================================
+   RESET & SETUP CHUNG
+   ========================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #fcfcfd;
+    color: #333333;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ==========================================
+   HEADER
+   ========================================== */
+.header {
+    background: #ffffff;
+    border-bottom: 1px solid #f0f0f0;
+    padding: 15px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 36px;
+    object-fit: contain;
+    display: block;
+}
+
+/* User Menu */
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.currency {
+    font-size: 14px;
+    font-weight: 700;
+    color: #777e90;
+}
+
+.flag-wrapper {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flag-img {
+    width: 135%;
+    height: 135%;
+    object-fit: cover;
+}
+
+.notification-wrapper {
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.bell-icon {
+    stroke: #777e90;
+    transition: stroke 0.2s;
+}
+
+.notification-wrapper:hover .bell-icon {
+    stroke: #353945;
+}
+
+.bell-badge {
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    background-color: #ff4d4f;
+    color: #ffffff;
+    font-size: 9px;
+    font-weight: 700;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid #ffffff;
+}
+
+.divider {
+    width: 1px;
+    height: 28px;
+    background-color: #e6e8ec;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.avatar-wrapper {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #e6e8ec;
+}
+
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.user-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: #353945;
+}
+
+.arrow-down {
+    margin-left: 2px;
+    transition: transform 0.2s;
+}
+
+.user-profile:hover .arrow-down {
+    transform: translateY(1px);
+}
+
+/* ==========================================
+   LAYOUT HAI CỘT CHÍNH
+   ========================================== */
+.main-content {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 40px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+/* ==========================================
+   BREADCRUMB (THANH ĐIỀU HƯỚNG)
+   ========================================== */
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #777e90;
+    margin-bottom: 24px;
+}
+
+.breadcrumb a {
+    color: #777e90;
+}
+
+.breadcrumb a:hover {
+    color: #333333;
+}
+
+.breadcrumb .separator {
+    color: #b1b5c3;
+    font-size: 12px;
+    user-select: none;
+}
+
+.breadcrumb .current {
+    color: #b1b5c3;
+}
+
+/* ==========================================
+   TIÊU ĐỀ & ĐƯỜNG PHÂN CÁCH
+   ========================================== */
+.main-title {
+    font-size: 40px;
+    font-weight: 700;
+    color: #141416;
+    letter-spacing: -0.5px;
+    margin-bottom: 32px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid #f4f5f6;
+}
+
+/* ==========================================
+   SECTION: TOUR INFO
+   ========================================== */
+section {
+    margin-bottom: 40px;
+}
+
+.tour-section h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #141416;
+    margin-bottom: 24px;
+}
+
+.info-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f4f5f6;
+    padding: 16px 24px;
+    border-radius: 16px;
+    margin-bottom: 12px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.info-item label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #141416;
+}
+
+.info-item p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #777e90;
+}
+
+.btn-edit {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777e90;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-edit:hover {
+    background-color: #e6e8ec;
+    color: #141416;
+}
+
+/* ==========================================
+   SECTION: CREDIT CARDS
+   ========================================== */
+.payment-section h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #23262f;
+    margin-bottom: 20px;
+}
+
+.card-brands {
+    margin-bottom: 24px;
+}
+
+.brand-img {
+    height: 52px;
+    object-fit: contain;
+    display: block;
+}
+
+/* 2 Thẻ ảo trực quan */
+.virtual-cards {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.v-card {
+    flex: 1;
+}
+
+.v-card-img {
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    display: block;
+    transition: transform 0.2s;
+}
+
+.v-card-img:hover {
+    transform: translateY(-3px);
+}
+
+/* ==========================================
+   PAYMENT FORM
+   ========================================== */
+.payment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #353945;
+    text-transform: uppercase;
+}
+
+.form-group input {
+    padding: 12px 16px;
+    border: 1px solid #e6e8ec;
+    border-radius: 12px;
+    font-size: 14px;
+    background: #ffffff;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #3b71fe;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.form-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.btn-submit {
+    background: #3b71fe;
+    color: #ffffff;
+    border: none;
+    padding: 16px;
+    border-radius: 24px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background: #2859d9;
+}
+
+/* ==========================================
+   RIGHT COLUMN: BOOKING SUMMARY CARD
+   ========================================== */
+.booking-summary-card {
+    background: #ffffff;
+    border: 1px solid #e6e8ec;
+    border-radius: 20px;
+    padding: 30px;
+    position: sticky;
+    top: 20px;
+}
+
+.booking-summary-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.rating {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.rating span {
+    color: #777e90;
+    font-weight: 400;
+}
+
+.hotel-img-wrapper {
+    width: 100%;
+    height: 180px;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.hotel-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.room-info {
+    font-size: 14px;
+    color: #777e90;
+    margin-bottom: 16px;
+}
+
+.stay-dates {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.stay-dates label, .guests-info label {
+    font-size: 11px;
+    color: #b1b5c3;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.stay-dates p, .guests-info p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.guests-info {
+    margin-bottom: 24px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e6e8ec;
+    margin-bottom: 24px;
+}
+
+.booking-summary-card h4 {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #777e90;
+    margin-bottom: 12px;
+}
+
+.price-row strong {
+    color: #23262f;
+}
+
+.total-row {
+    font-size: 16px;
+    font-weight: 700;
+    color: #23262f;
+    margin-top: 16px;
+    border-top: 1px solid #f4f5f6;
+    padding-top: 16px;
+}
+
+.total-row strong {
+    font-size: 20px;
+}
+
+.report-text {
+    text-align: center;
+    color: #b1b5c3;
+    font-size: 12px;
+    margin-top: 24px;
+    cursor: pointer;
+}
+
+/* ==========================================
+   PROMO BANNER
+   ========================================== */
+.promo-banner {
+    background-image: url('./resource/background-blue.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    padding: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffffff;
+    margin-top: 40px;
+    margin-bottom: 60px;
+    gap: 40px;
+}
+
+.promo-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.promo-text h2 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.promo-text p {
+    font-size: 14px;
+    opacity: 0.95;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.promo-subscribe {
+    display: flex;
+    background: #ffffff;
+    padding: 6px 8px 6px 16px;
+    border-radius: 100px;
+    width: 100%;
+    max-width: 480px;
+    height: 64px;
+    align-items: center;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.promo-subscribe input {
+    border: none;
+    outline: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: #353945;
+    flex-grow: 1;
+    background: transparent;
+}
+
+.promo-subscribe input::placeholder {
+    color: #b1b5c3;
+}
+
+.btn-subscribe {
+    background: #3b71fe;
+    color: #ffffff;
+    border: none;
+    padding: 0 24px;
+    height: 100%;
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    white-space: nowrap;
+}
+
+.btn-subscribe:hover {
+    background: #2859d9;
+}
+
+.btn-subscribe:active {
+    transform: scale(0.97);
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+.footer {
+    background: #f4f5f6;
+    padding: 60px 0;
+    border-top: 1px solid #e6e8ec;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-brand .logo img {
+    height: 36px;
+    object-fit: contain;
+}
+
+.footer-brand p {
+    font-size: 14px;
+    color: #777e90;
+    max-width: 280px;
+}
+
+.theme-toggle {
+    display: flex;
+    gap: 12px;
+    cursor: pointer;
+    background: #e6e8ec;
+    width: fit-content;
+    padding: 6px 12px;
+    border-radius: 16px;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.footer-col h5 {
+    font-size: 16px;
+    color: #23262f;
+    margin-bottom: 20px;
+}
+
+.footer-col ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-col ul li a {
+    font-size: 14px;
+    color: #777e90;
+    transition: color 0.2s;
+}
+
+.footer-col ul li a:hover {
+    color: #3b71fe;
+}
+
+
+/* ==========================================
+   MEDIA QUERIES - RESPONSIVE MOBILE TWEAKS
+   ========================================== */
+
+/* Khi màn hình nhỏ hơn 991px: Chuyển layout 2 cột thành 1 cột */
+@media (max-width: 991px) {
+    .main-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .booking-summary-card {
+        position: static; /* Gỡ ghim sticky để cuộn tự nhiên ở dưới */
+    }
+}
+
+/* Khi màn hình nhỏ hơn 768px: Tối ưu hóa Footer và Promo Banner */
+@media (max-width: 768px) {
+    .promo-banner {
+        padding: 40px 24px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+    
+    .promo-text h2 {
+        font-size: 28px;
+    }
+    
+    .promo-subscribe {
+        max-width: 100%;
+        height: 56px;
+    }
+
+    /* Bố cục Footer chuẩn Mobile */
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Các cột liên kết xếp thành 2 cột đều nhau như ảnh số 2 */
+    .footer-links {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 20px;
+    }
+}
+
+/* Khi màn hình nhỏ hơn 576px (Dòng điện thoại nhỏ): Thẻ ngân hàng xếp dọc */
+@media (max-width: 576px) {
+    .main-title {
+        font-size: 32px;
+        margin-bottom: 24px;
+        padding-bottom: 24px;
+    }
+
+    .tour-section h2 {
+        font-size: 24px;
+    }
+
+    /* Hai thẻ ảo tự động chuyển sang xếp dọc (ảnh số 1) */
+    .virtual-cards {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .v-card {
+        width: 100%;
+    }
+
+    /* Form dòng nhỏ */
+    .form-row {
+        grid-template-columns: 1fr; /* Ngày hết hạn và CVV xếp chồng */
+        gap: 16px;
+    }
+    
+    /* Header menu thu nhỏ khoảng cách */
+    .user-menu {
+        gap: 12px;
+    }
+    
+    .divider {
+        height: 20px;
+    }
+}

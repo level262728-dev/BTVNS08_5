@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm your Book - TripGuide</title>
+    <link class="re-doc-link" rel="stylesheet" href="./s08_5.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="./resource/tripguide-logo.png" alt="TripGuide Logo">
+            </div>
+            <div class="user-menu">
+                <span class="currency">USD</span>
+                <div class="flag-wrapper">
+                    <img src="https://flagcdn.com/w40/us.png" alt="US Flag" class="flag-img">
+                </div>
+                <div class="notification-wrapper">
+                    <svg class="bell-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#777e90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                        <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                    </svg>
+                    <span class="bell-badge">1</span>
+                </div>
+                <div class="divider"></div>
+                <div class="user-profile">
+                    <div class="avatar-wrapper">
+                        <img src="https://i.pravatar.cc/150?img=60" alt="Delowar" class="avatar-img">
+                    </div>
+                    <span class="user-name">Delowar</span>
+                    <svg class="arrow-down" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#353945" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container main-content">
+        
+        <!-- Cột bên trái (Thông tin Tour & Thẻ) -->
+        <div class="left-col">
+            
+            <!-- Breadcrumb điều hướng -->
+            <nav class="breadcrumb">
+                <a href="#">Home</a>
+                <span class="separator">&gt;</span>
+                <a href="#">Hotel list</a>
+                <span class="separator">&gt;</span>
+                <a href="#">Hotel details</a>
+                <span class="separator">&gt;</span>
+                <span class="current">Confirm and pay</span>
+            </nav>
+
+            <h1 class="main-title">Confirm your Book</h1>
+            
+            <!-- Your Tour Section -->
+            <section class="tour-section">
+                <h2>Your tour</h2>
+                
+                <div class="info-box">
+                    <div class="info-item">
+                        <label>Date</label>
+                        <p>June 27 – 30, 2020</p>
+                    </div>
+                    <button type="button" class="btn-edit" aria-label="Edit date">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                            <path d="M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="info-box">
+                    <div class="info-item">
+                        <label>Traveller</label>
+                        <p>1 Passenger</p>
+                    </div>
+                    <button type="button" class="btn-edit" aria-label="Edit traveller">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                            <path d="M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Credit Cards Section -->
+            <section class="payment-section">
+                <h2>Credit Cards</h2>
+                
+                <!-- Dải thương hiệu thẻ dạng ảnh nguyên tấm -->
+                <div class="card-brands">
+                    <img src="./resource/credit-icon.png" alt="Payment Brands" class="brand-img">
+                </div>
+
+                <!-- 2 Thẻ ảo trực quan sử dụng ảnh nguyên tấm -->
+                <div class="virtual-cards">
+                    <div class="v-card">
+                        <img src="./resource/card-mastercard.png" alt="Mastercard Card" class="v-card-img">
+                    </div>
+                    <div class="v-card">
+                        <img src="./resource/card-visa.png" alt="Visa Card" class="v-card-img">
+                    </div>
+                </div>
+
+                <!-- Form nhập thông tin thanh toán -->
+                <form class="payment-form" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label>Card Number</label>
+                        <input type="text" value="5884 6241 4444 3333">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Expiry Date</label>
+                            <input type="text" placeholder="MM / YY">
+                        </div>
+                        <div class="form-group">
+                            <label>CVC/CVV</label>
+                            <input type="text" placeholder="****">
+                        </div>
+                    </div>
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="save-card" checked>
+                        <label for="save-card">Save Card</label>
+                    </div>
+                    <button type="submit" class="btn-submit">Confirm and reserve</button>
+                </form>
+            </section>
+        </div>
+
+        <!-- Cột bên phải (Thông tin Khách sạn & Hóa đơn) -->
+        <div class="right-col">
+            <div class="booking-summary-card">
+                <h3>Switzerland Hotels and Places to Stay</h3>
+                <div class="rating">⭐ 4.8 <span>(122 reviews)</span></div>
+                
+                <!-- Ảnh Tour du lịch -->
+                <div class="hotel-img-wrapper">
+                    <img src="./resource/tour-image.png" alt="Switzerland Hotel" class="hotel-img">
+                </div>
+
+                <p class="room-info">1 bedroom + 1 private room</p>
+
+                <div class="stay-dates">
+                    <div>
+                        <label>Check in</label>
+                        <p>June 27, 2020</p>
+                    </div>
+                    <div>
+                        <label>Check out</label>
+                        <p>June 30, 2020</p>
+                    </div>
+                </div>
+                <div class="guests-info">
+                    <label>Guest</label>
+                    <p>2 guests</p>
+                </div>
+
+                <hr>
+
+                <h4>Booked details</h4>
+                <div class="price-row">
+                    <span>$119 x 5 nights</span>
+                    <strong>$833</strong>
+                </div>
+                <div class="price-row">
+                    <span>Occupancy tax and fee</span>
+                    <strong>-$125</strong>
+                </div>
+                <div class="price-row">
+                    <span>Service fee</span>
+                    <strong>$103</strong>
+                </div>
+                <div class="price-row total-row">
+                    <span>Total</span>
+                    <strong>$833</strong>
+                </div>
+                
+                <p class="report-text">Report this property</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Banner ưu đãi -->
+    <div class="container">
+        <div class="promo-banner">
+            <div class="promo-text">
+                <h2>Get our pro offers</h2>
+                <p>Create a visual identity for your company, and an overall brand</p>
+            </div>
+            <div class="promo-subscribe">
+                <input type="email" placeholder="Type your email here" aria-label="Email address">
+                <button type="button" class="btn-subscribe">Subscribe</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="./resource/tripguide-logo.png" alt="TripGuide Logo">
+                </div>
+                <p>This is the team that specializes in making sure in the find it a your interior looks cool</p>
+                <div class="theme-toggle">
+                    <span>☀️</span> <span>🌙</span>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h5>Services</h5>
+                    <ul>
+                        <li><a href="#">Travel Booking</a></li>
+                        <li><a href="#">Flight Booking</a></li>
+                        <li><a href="#">Car Booking</a></li>
+                        <li><a href="#">Fivestar Hotel</a></li>
+                        <li><a href="#">Traveling</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="#">Account</a></li>
+                        <li><a href="#">Legal</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Terms & Condition</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Business</h5>
+                    <ul>
+                        <li><a href="#">Success</a></li>
+                        <li><a href="#">About Locato</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Information</a></li>
+                        <li><a href="#">Travel Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
